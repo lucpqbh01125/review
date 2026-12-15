@@ -1,0 +1,7 @@
+node_modules
+dist
+.eslintcache
+.env.local
+.wrangler
+.dev.vars*
+*.log

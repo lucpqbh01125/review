@@ -1,0 +1,47 @@
+@use 'sass:math';
+@use 'variables' as *;
+
+// Convert px number to rem based on 1rem = 14px
+@function rem($px) {
+  @return math.div($px, $root-font-size) * 1rem;
+}
+
+// Ellipsis helper (Foxgo standard)
+@mixin ellipsis($line: 1) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  @if $line == 1 {
+    white-space: nowrap;
+  } @else {
+    display: -webkit-box;
+    -webkit-line-clamp: $line;
+    -webkit-box-orient: vertical;
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+}
+
+// Smooth transition
+@mixin transition($speed: 0.25s) {
+  transition: all $speed ease;
+}
+
+// Responsive media mixins
+@mixin tablet {
+  @media (max-width: #{$breakpoint-tablet-max}) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media (max-width: #{$breakpoint-tablet}) {
+    @content;
+  }
+}
+
+@mixin mobile-sm {
+  @media (max-width: #{$breakpoint-mobile}) {
+    @content;
+  }
+}

@@ -1,0 +1,36 @@
+:root,
+[data-theme='light'] {
+  --bg-canvas: #f2f4f8;
+  --bg-surface: rgba(255, 255, 255, 0.88);
+  --bg-pill: rgba(248, 250, 252, 0.94);
+  --bg-pill-active: #ffffff;
+  --border-subtle: #cbd5e1;
+  --border-strong: #94a3b8;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --edge-base: #cfd7e3;
+  --hub-glow-inner: rgba(74, 130, 255, 0.42);
+  --hub-glow-outer: rgba(147, 185, 255, 0.16);
+  --grid-dot: rgba(100, 116, 139, 0.14);
+  --shadow-pill: 0 0.143rem 0.714rem rgba(15, 23, 42, 0.05);
+  --shadow-pill-active: 0 0.429rem 1.429rem rgba(37, 99, 235, 0.16);
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #0b1020;
+  --bg-surface: rgba(17, 24, 46, 0.86);
+  --bg-pill: rgba(21, 29, 54, 0.92);
+  --bg-pill-active: #1d284a;
+  --border-subtle: rgba(148, 163, 184, 0.24);
+  --border-strong: rgba(148, 163, 184, 0.48);
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --edge-base: rgba(148, 163, 184, 0.22);
+  --hub-glow-inner: rgba(59, 130, 246, 0.42);
+  --hub-glow-outer: rgba(37, 99, 235, 0.14);
+  --grid-dot: rgba(148, 163, 184, 0.1);
+  --shadow-pill: 0 0.286rem 1rem rgba(0, 0, 0, 0.32);
+  --shadow-pill-active: 0 0.571rem 1.857rem rgba(59, 130, 246, 0.28);
+}

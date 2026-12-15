@@ -1,0 +1,50 @@
+@use 'variables' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  font-size: 14px; // Foxgo standard: 1rem = 14px
+  overflow-x: clip;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+  font-family: $font-sans;
+  font-size: 1rem;
+  line-height: 1.4;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+}
+
+*:focus-visible {
+  outline: 0.143rem solid rgba($color-blue, 0.6);
+  outline-offset: 0.143rem;
+}

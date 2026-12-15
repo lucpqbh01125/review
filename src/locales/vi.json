@@ -1,0 +1,129 @@
+{
+  "app": {
+    "title": "DEVELOPER WORKFLOW",
+    "subtitle": "THE ENDLESS CODE REVIEW",
+    "prTag": "PR #404 · merge/feat-login-DEVELOP",
+    "live": "AUTO-RUN LIVE",
+    "paused": "PAUSED",
+    "play": "Tiếp tục",
+    "pause": "Tạm dừng",
+    "restart": "Chạy lại",
+    "speed": "Tốc độ",
+    "themeLight": "Sáng",
+    "themeDark": "Dark Navy",
+    "tagline": "CODE IS EASY. GETTING APPROVED IS THE REAL CHALLENGE."
+  },
+  "sections": {
+    "developer": "DEVELOPER",
+    "reviewEngine": "CODE REVIEW ENGINE",
+    "reviewResults": "REVIEW RESULTS",
+    "branchFailed": "NHÁNH KHÔNG ĐẠT · LOOP",
+    "branchPassed": "NHÁNH ĐẠT · MERGED"
+  },
+  "nodes": {
+    "createBranch": {
+      "title": "CREATE BRANCH",
+      "desc": "Tạo nhánh mới"
+    },
+    "writeCode": {
+      "title": "WRITE CODE",
+      "desc": "Bắt đầu code"
+    },
+    "fixBug": {
+      "title": "FIX BUG",
+      "desc": "Sửa bug"
+    },
+    "createBug": {
+      "title": "CREATE BUG",
+      "desc": "Tạo bug ngoài dự kiến"
+    },
+    "submitPr": {
+      "title": "SUBMIT PULL REQUEST",
+      "desc": "Gửi PR lên review"
+    },
+    "pullRequest": {
+      "title": "PULL REQUEST",
+      "desc": "Tiếp nhận PR"
+    },
+    "anhToiReview": {
+      "title": "ANH TÔI REVIEW",
+      "desc": "Soi từng dòng code"
+    },
+    "codeInspection": {
+      "title": "CODE INSPECTION",
+      "desc": "Kiểm tra logic & style"
+    },
+    "approvalGate": {
+      "title": "APPROVAL GATE",
+      "desc": "Cổng duyệt cuối cùng"
+    },
+    "requestChanges": {
+      "title": "REQUEST CHANGES",
+      "desc": "Yêu cầu sửa lại"
+    },
+    "prRejected": {
+      "title": "PR REJECTED",
+      "desc": "Từ chối merge"
+    },
+    "returnToDeveloper": {
+      "title": "RETURN TO DEVELOPER",
+      "desc": "Trả code về dev"
+    },
+    "fixCodePush": {
+      "title": "FIX CODE & PUSH AGAIN",
+      "desc": "Sửa code & push lại"
+    },
+    "approved": {
+      "title": "APPROVED",
+      "desc": "Đã được duyệt"
+    },
+    "mergePr": {
+      "title": "MERGE PULL REQUEST",
+      "desc": "Gộp vào main"
+    },
+    "deployedCompleted": {
+      "title": "DEPLOYED / COMPLETED",
+      "desc": "Hoàn tất triển khai"
+    }
+  },
+  "badges": {
+    "codePushed": "CODE PUSHED",
+    "reviewStarted": "REVIEW STARTED",
+    "bugDetected": "BUG DETECTED",
+    "changesRequested": "CHANGES REQUESTED",
+    "fixAgain": "FIX AGAIN",
+    "prReopened": "PR REOPENED",
+    "approvalPending": "APPROVAL PENDING",
+    "finallyMerged": "FINALLY MERGED",
+    "reviewAgain": "REVIEW AGAIN"
+  },
+  "rounds": {
+    "loopTitle": "SAME PULL REQUEST · REVIEW LOOP",
+    "round01": "REVIEW ROUND 01",
+    "round02": "REVIEW ROUND 02",
+    "round03": "REVIEW ROUND 03",
+    "round04": "REVIEW ROUND 04",
+    "status01": "CHANGES REQUESTED",
+    "status02": "REVIEW AGAIN",
+    "status03": "FIX AGAIN",
+    "status04": "FINAL GATE"
+  },
+  "logs": {
+    "devInit": "[PR #404] Dev tạo nhánh, viết code đầy tự tin... và vô tình tạo thêm 1 bug ẩn.",
+    "submitR1": "[PR #404] Push code & mở Pull Request. Tự tin 100% sẽ được approve ngay!",
+    "reviewR1": "[VÒNG 01] Anh Tôi Review bật kính lúp soi từng dấu chấm phẩy và đặt tên biến...",
+    "rejectR1": "[VÒNG 01] BUG DETECTED! Anh Tôi bấm Request Changes — 14 comment góp ý nhẹ.",
+    "loopR1": "[VÒNG 01] Trả PR về Developer. REVIEW AGAIN · CHANGES REQUESTED.",
+    "submitR2": "[VÒNG 02] PR REOPENED! Dev fix bug cũ nhưng phát sinh thêm 1 bug mới.",
+    "reviewR2": "[VÒNG 02] Anh Tôi Review quay lại kiểm tra: \"Ủa sao cái này vẫn chưa tối ưu em?\"",
+    "rejectR2": "[VÒNG 02] PR REJECTED lần 2! Yêu cầu tách hàm và viết lại logic gọn hơn.",
+    "loopR2": "[VÒNG 02] Vòng lặp vô tận tiếp diễn — FIX AGAIN · REVIEW AGAIN.",
+    "submitR3": "[VÒNG 03] PR REOPENED! Refactor sạch đẹp, commit message chuẩn chỉnh.",
+    "reviewR3": "[VÒNG 03] Anh Tôi Review gật gù... nhưng phát hiện 1 dòng thừa khoảng trắng!",
+    "loopR3": "[VÒNG 03] CHANGES REQUESTED lần 3! Sửa nốt 1 dòng cuối rồi push lại nhé em.",
+    "submitR4": "[VÒNG 04] PR REOPENED! Chỉ sửa đúng 2 ký tự. Cầu nguyện qua ải!",
+    "pendingR4": "[VÒNG 04] APPROVAL PENDING... Anh Tôi đang di chuột tới nút Approve...",
+    "approvedR4": "[VÒNG 04] APPROVED! Không thể tin được, cuối cùng cũng vượt qua Approval Gate!",
+    "deployedR4": "[VÒNG 04] FINALLY MERGED & DEPLOYED! PR #404 sống sót sau 4 vòng review."
+  }
+}

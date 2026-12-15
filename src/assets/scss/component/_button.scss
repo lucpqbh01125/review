@@ -1,0 +1,26 @@
+@use '../base/variables' as *;
+@use '../base/mixin' as *;
+
+.ctrl-btn {
+  font-family: $font-mono;
+  font-size: rem(11.5);
+  font-weight: 600;
+  padding: rem(5) rem(12);
+  border-radius: $radius-pill;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-pill);
+  color: var(--text-primary);
+  cursor: pointer;
+  @include transition(0.2s);
+
+  &:hover {
+    border-color: $color-blue;
+    color: $color-blue;
+  }
+
+  &--lang {
+    min-width: rem(44);
+    border-color: rgba($color-indigo, 0.4);
+    color: $color-indigo;
+  }
+}

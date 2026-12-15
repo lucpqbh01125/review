@@ -1,0 +1,129 @@
+{
+  "app": {
+    "title": "DEVELOPER WORKFLOW",
+    "subtitle": "THE ENDLESS CODE REVIEW",
+    "prTag": "PR #404 · merge/feat-login-DEVELOP",
+    "live": "AUTO-RUN LIVE",
+    "paused": "PAUSED",
+    "play": "Resume",
+    "pause": "Pause",
+    "restart": "Restart",
+    "speed": "Speed",
+    "themeLight": "Light",
+    "themeDark": "Dark Navy",
+    "tagline": "CODE IS EASY. GETTING APPROVED IS THE REAL CHALLENGE."
+  },
+  "sections": {
+    "developer": "DEVELOPER",
+    "reviewEngine": "CODE REVIEW ENGINE",
+    "reviewResults": "REVIEW RESULTS",
+    "branchFailed": "REJECTED BRANCH · LOOP",
+    "branchPassed": "PASSED BRANCH · MERGED"
+  },
+  "nodes": {
+    "createBranch": {
+      "title": "CREATE BRANCH",
+      "desc": "Spin up new branch"
+    },
+    "writeCode": {
+      "title": "WRITE CODE",
+      "desc": "Start coding"
+    },
+    "fixBug": {
+      "title": "FIX BUG",
+      "desc": "Patch known issue"
+    },
+    "createBug": {
+      "title": "CREATE BUG",
+      "desc": "Unexpected side effect"
+    },
+    "submitPr": {
+      "title": "SUBMIT PULL REQUEST",
+      "desc": "Open PR for review"
+    },
+    "pullRequest": {
+      "title": "PULL REQUEST",
+      "desc": "PR Queue"
+    },
+    "anhToiReview": {
+      "title": "ANH TÔI REVIEW",
+      "desc": "Line-by-line scrutiny"
+    },
+    "codeInspection": {
+      "title": "CODE INSPECTION",
+      "desc": "Logic & style check"
+    },
+    "approvalGate": {
+      "title": "APPROVAL GATE",
+      "desc": "Final merge gate"
+    },
+    "requestChanges": {
+      "title": "REQUEST CHANGES",
+      "desc": "Needs revision"
+    },
+    "prRejected": {
+      "title": "PR REJECTED",
+      "desc": "Merge blocked"
+    },
+    "returnToDeveloper": {
+      "title": "RETURN TO DEVELOPER",
+      "desc": "Sent back to dev"
+    },
+    "fixCodePush": {
+      "title": "FIX CODE & PUSH AGAIN",
+      "desc": "Patch & re-push"
+    },
+    "approved": {
+      "title": "APPROVED",
+      "desc": "LGTM! Ready"
+    },
+    "mergePr": {
+      "title": "MERGE PULL REQUEST",
+      "desc": "Merge into main"
+    },
+    "deployedCompleted": {
+      "title": "DEPLOYED / COMPLETED",
+      "desc": "Shipped to prod"
+    }
+  },
+  "badges": {
+    "codePushed": "CODE PUSHED",
+    "reviewStarted": "REVIEW STARTED",
+    "bugDetected": "BUG DETECTED",
+    "changesRequested": "CHANGES REQUESTED",
+    "fixAgain": "FIX AGAIN",
+    "prReopened": "PR REOPENED",
+    "approvalPending": "APPROVAL PENDING",
+    "finallyMerged": "FINALLY MERGED",
+    "reviewAgain": "REVIEW AGAIN"
+  },
+  "rounds": {
+    "loopTitle": "SAME PULL REQUEST · REVIEW LOOP",
+    "round01": "REVIEW ROUND 01",
+    "round02": "REVIEW ROUND 02",
+    "round03": "REVIEW ROUND 03",
+    "round04": "REVIEW ROUND 04",
+    "status01": "CHANGES REQUESTED",
+    "status02": "REVIEW AGAIN",
+    "status03": "FIX AGAIN",
+    "status04": "FINAL GATE"
+  },
+  "logs": {
+    "devInit": "[PR #404] Dev creates branch, writes clean code... and sneaks in 1 unexpected bug.",
+    "submitR1": "[PR #404] Code pushed & PR submitted. 100% confident of an instant LGTM!",
+    "reviewR1": "[ROUND 01] Anh Tôi Review activates magnifying glass on every variable name...",
+    "rejectR1": "[ROUND 01] BUG DETECTED! Request Changes triggered with 14 friendly comments.",
+    "loopR1": "[ROUND 01] Returned to Developer. REVIEW AGAIN · CHANGES REQUESTED.",
+    "submitR2": "[ROUND 02] PR REOPENED! Fixed the old bug, accidentally spawned a brand new one.",
+    "reviewR2": "[ROUND 02] Anh Tôi Review inspects again: \"Can we make this more idiomatic?\"",
+    "rejectR2": "[ROUND 02] PR REJECTED #2! Refactor requested before passing Approval Gate.",
+    "loopR2": "[ROUND 02] The endless loop continues — FIX AGAIN · REVIEW AGAIN.",
+    "submitR3": "[ROUND 03] PR REOPENED! Refactored cleanly with spotless commit messages.",
+    "reviewR3": "[ROUND 03] Anh Tôi Review nods slowly... then spots 1 trailing whitespace!",
+    "loopR3": "[ROUND 03] CHANGES REQUESTED #3! Fix that final nitpick and push again.",
+    "submitR4": "[ROUND 04] PR REOPENED! Diff is literally 2 characters. Fingers crossed!",
+    "pendingR4": "[ROUND 04] APPROVAL PENDING... Cursor hovering over the Approve button...",
+    "approvedR4": "[ROUND 04] APPROVED! Against all odds, PR #404 cleared the Approval Gate!",
+    "deployedR4": "[ROUND 04] FINALLY MERGED & DEPLOYED! Survived 4 rounds of code review."
+  }
+}

@@ -1,0 +1,10 @@
+confirmModulesPurge: false
+
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  workerd: true
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - esbuild
+  - workerd
