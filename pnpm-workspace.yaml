@@ -1,5 +1,8 @@
 confirmModulesPurge: false
 
+packages:
+  - '.'
+
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
